@@ -9,6 +9,3 @@ Trabajo académico orientado al análisis de imágenes satelitales para la detec
 - Aplicación de conceptos de procesamiento de imágenes
 - Análisis de cobertura forestal
 - Enfoque en monitoreo ambiental
-
-**Autor:** Amid Ramírez  
-**Año:** 2024
